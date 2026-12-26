@@ -249,7 +249,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Et trobes al carrer major d'Ossos. L'edifici m\u00e9s notori \u00e9s una esgl\u00e9sia amb un petit cementiri al costat i un campanar ru\u00efn\u00f3s que apunta cap a la lluna com un dit crispat. A l'altra banda del carrer, escrita directament sobre la pedra, es pot llegir la paraula <i>posada</i> damunt una porta esbotzada, flanquejada per finestres fosques on pengen teranyines com cortines fantasmals.</p><p style=\"text-align: justify;\">El carrer s'allarga fins a perdre's en la foscor. A les cases no s'hi veu cap mena de llum.</p>",
+                    "text": "<p style=\"text-align: justify; \">Et trobes al carrer major d'Ossos. L'edifici m\u00e9s notori \u00e9s una esgl\u00e9sia amb un petit cementiri al costat i un campanar ru\u00efn\u00f3s que apunta cap a la lluna com un dit crispat. A l'altra banda del carrer, escrita directament sobre la pedra, es pot llegir la paraula <i>posada</i> sobre una porta esbotzada, flanquejada per finestres fosques on pengen teranyines com cortines fantasmals.</p><p style=\"text-align: justify;\">El carrer s'allarga fins a perdre's en la foscor. A les cases no s'hi veu cap mena de llum.</p>",
                     "links": [
                         {
                             "text": "<p>Entres a l'esgl\u00e9sia</p>",
@@ -340,7 +340,7 @@
                             "compare_with_value": "1"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify; \">Aleshores recordes el neguit del carnisser quan et va sentir arribar i els seus esfor\u00e7os per aparentar normalitat. Aix\u00ed \u00e9s exactament com es comportaria alg\u00fa que amaga alguna cosa.</p>",
+                    "text": "<p style=\"text-align: justify; \">Aleshores recordes el neguit del carnisser quan et va sentir arribar i els seus esfor\u00e7os per aparentar normalitat. Aix\u00ed \u00e9s exactament com es comportaria alg\u00fa que amagués alguna cosa.</p>",
                     "links": []
                 },
                 {
@@ -485,7 +485,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">Quan arribes a casa del carnisser, travesses la botiga pudent i puges directament al pis de dalt. Els taulons del terra cruixen i ballotegen sota els teus peus. </p><p style=\"text-align: justify;\">L'habitaci\u00f3 del fons \u00e9s una petita alcova de mobiliari esc\u00e0s: una taula, un cavallet de pintor, un llit senzill amb m\u00e0rfega de palla i un armari feixuc lleugerament oblic respecte a la paret. Damunt la taula penja un quadre de tons apagats que representa una dona jove amb uns ulls que semblen fets per a la tristesa.</p>",
+                    "text": "<p style=\"text-align: justify;\">Quan arribes a casa del carnisser, travesses la botiga pudent i puges directament al pis de dalt. Els taulons del terra cruixen i ballotegen sota els teus peus. </p><p style=\"text-align: justify;\">L'habitaci\u00f3 del fons \u00e9s una petita cambra de mobiliari esc\u00e0s: una taula, un cavallet de pintor, un llit senzill amb m\u00e0rfega de palla i un armari feixuc lleugerament oblic respecte a la paret. Damunt la taula penja un quadre de tons apagats que representa una dona jove amb uns ulls que semblen fets per a la tristesa.</p>",
                     "links": [
                         {
                             "text": "<p>Despenges el quadre</p>",
@@ -1091,7 +1091,7 @@
                         }
                     ],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Agafes un dels pans de pag\u00e8s i a canvi deixes les \u00faltimes monedes damunt el taulell.</p><p style=\"text-align: justify; \">Menges fins a sadollar-te. \u00c9s pa negre, molt bast, per\u00f2 dens i reconstituent. <span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Et guardes el sobrer al sarr\u00f3.</span></p>",
+                    "text": "<p style=\"text-align: justify; \">Agafes una de les fogasses i a canvi deixes les \u00faltimes monedes damunt el taulell.</p><p style=\"text-align: justify; \">Menges fins a sadollar-te. \u00c9s pa negre, molt bast, per\u00f2 dens i reconstituent. <span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Et guardes el sobrer al sarr\u00f3.</span></p>",
                     "links": [
                         {
                             "text": "<p>Surts al carrer</p>",
@@ -1310,7 +1310,7 @@
                             "compare_with_value": "0"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify;\">Aboques el vi que et queda a l'escudella i et quedes observant-ne els remolins carmesins i hipn\u00f2tics.</p><p style=\"text-align: justify;\">Fas un bot quan et neix un pensament al cap; del no-res, com si alg\u00fa l'hi hagu\u00e9s posat.</p><p style=\"text-align: justify;\"><i>Has de tornar a Ossos. Troba el cor del guardi\u00e0 i torna'l all\u00e0 on pertany.</i></p><p style=\"text-align: justify;\">Obres la boca de l'estupefacci\u00f3 i mires la verge, com demanant explicacions. Per\u00f2 ella nom\u00e9s t'observa amb els seus ulls de pedra inerta.</p>",
+                    "text": "<p style=\"text-align: justify;\">Aboques el vi que et resta dins el bol i et quedes observant-ne els remolins carmesins i hipn\u00f2tics que forma.</p><p style=\"text-align: justify;\">Fas un bot quan et neix un pensament al cap; del no-res, com si alg\u00fa l'hi hagu\u00e9s posat.</p><p style=\"text-align: justify;\"><i>Has de tornar a Ossos. Troba el cor del guardi\u00e0 i torna'l all\u00e0 on pertany.</i></p><p style=\"text-align: justify;\">Obres la boca de l'estupefacci\u00f3 i mires la verge, com demanant explicacions. Per\u00f2 ella nom\u00e9s et sosté la mirada, amb els seus ulls de pedra inerta.</p>",
                     "links": []
                 },
                 {
@@ -1326,7 +1326,7 @@
                             "compare_with_value": "1"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify;\">Aboques el vi que et queda a l'escudella per\u00f2 no passa res.</p>",
+                    "text": "<p style=\"text-align: justify;\">Aboques el vi que et resta dins el bol per\u00f2 no passa res d'especial.</p>",
                     "links": []
                 },
                 {
@@ -1375,10 +1375,10 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">L'interior de la posada \u00e9s un garbuix de pols i cendra. Un cop d'ull r\u00e0pid n'hi ha prou per assegurar-te que a la sala principal no hi ha res m\u00e9s que taules i munts de palla podrida.</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">En una petita estan\u00e7a contigua topes amb un ja\u00e7 de palla fresca i les restes d'una cuina vella. Remenes fins a l'\u00faltim rac\u00f3, per\u00f2 malgrat el teu esment nom\u00e9s trobes pans secs i unes ampolles de vi que ara no et v\u00e9nen gens de gust.</span></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Surts al carrer. Ossos ara se t'apareix immens, estenent-se fins a una infinitat blanca. On buscar? L'esgl\u00e9sia? Les cases? \u00c9s massa per a un parell de mans desorientades.</span></p>",
+                    "text": "<p style=\"text-align: justify;\">L'interior de la posada \u00e9s un desordre de pols i cendres. Amb un cop d'ull n'hi ha prou per assegurar-te que a la sala principal no hi ha res m\u00e9s que taules i munts de palla podrida.</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">En una petita estan\u00e7a contigua topes amb un ja\u00e7 de palla fresca i les restes d'una cuina. Remenes fins a l'\u00faltim rac\u00f3, per\u00f2 malgrat els teus esforços nom\u00e9s trobes una pila de pa sec i unes ampolles de vi que, ara per ara, no et ve gens de gust.</span></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Surts al carrer. Ossos se t'apareix immens, estenent-se fins a una infinitat blanca. On buscar? A l'esgl\u00e9sia? A les cases? Qualsevol opció és \u00c9s massa per a un parell de mans desorientades.</span></p>",
                     "links": [
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": []
@@ -1396,10 +1396,10 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Les portes de l'esgl\u00e9sia s\u00f3n tancades. Les colpeges amb totes les teves forces per\u00f2 la fusta \u00e9s tan gruixuda que dubtes que res es pugui sentir a l'altra banda. Una volta a l'edifici no revela cap altra possibilitat d'acc\u00e9s. Trobes una porteta de metall a la part del darrere, per\u00f2 \u00e9s tan tancada com el portal principal. Tot i que aquesta vegada sents la teva trucada ressonar a l'interior, no obtens cap resposta.</p><p style=\"text-align: justify;\">Consideres les finestres per\u00f2 els murs s\u00f3n massa llisos per enfilar-s'hi. A m\u00e9s, tens la certesa que, en cas que poguessis arribar-hi, serien massa estretes.</p><p style=\"text-align: justify;\">L'\u00fanic que pots fer \u00e9s recolzar l'esquena als murs vells i contemplar la lenta per\u00f2 inexorable expansi\u00f3 de la neula. Ossos \u00e9s, simplement, massa gran.</p>",
+                    "text": "<p style=\"text-align: justify; \">Les portes de l'esgl\u00e9sia estan tancades. Les colpeges amb totes les teves forces per\u00f2 la fusta \u00e9s tan gruixuda que dubtes que res es pugui sentir a l'altra banda. Una volta a l'edifici no revela cap altra possibilitat d'acc\u00e9s. Trobes una porteta de metall a la part del darrere, tan tancada com el portal principal. Tot i que aquesta vegada sents la teva trucada ressonar a l'interior, no obtens cap resposta.</p><p style=\"text-align: justify;\">Consideres les finestres per\u00f2 els murs s\u00f3n massa llisos per enfilar-s'hi. A m\u00e9s, tens la certesa que, en cas que poguessis arribar-hi, serien massa estretes.</p><p style=\"text-align: justify;\">L'\u00fanic que pots fer \u00e9s recolzar l'esquena als murs vells i contemplar la lenta per\u00f2 inexorable expansi\u00f3 de la neula. Ossos \u00e9s, simplement, massa gran per a una persona sola.</p>",
                     "links": [
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": []
@@ -1417,7 +1417,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Desf\u00e0s el cam\u00ed fins a Ossos tan r\u00e0pid com t'ho permeten les botes carregades de fang. La neula ara \u00e9s omnipresent, un mur esp\u00e8s que la teva llum amb prou feines aconsegueix foradar. \"Nom\u00e9s \u00e9s neula\", et dius entre esbufecs, \"nom\u00e9s \u00e9s neula\", et repeteixes mentre corres travessant la blanca cortina i a les orelles et ressona, incessant, el cor enfollidor de mil veus impossibles.</p><p style=\"text-align: justify;\">Les primeres cases apareixen de cop entre la broma. T'atures a l'inici del carrer major i t'esforces per apaivagar la respiraci\u00f3 desbocada. Ossos nom\u00e9s \u00e9s un poble per\u00f2 no deixen de ser massa cases, desenes de rostres que t'observen amb les seves finestres ombr\u00edvoles i semblen riure amb les seves boques fetes de porta.</p>",
+                    "text": "<p style=\"text-align: justify; \">Desf\u00e0s el cam\u00ed fins a Ossos tan r\u00e0pid com et permeten les botes carregades de fang. La neula ara \u00e9s omnipresent, un mur esp\u00e8s que la teva llum amb prou feines aconsegueix foradar. \"Nom\u00e9s \u00e9s neula\", et dius entre esbufecs, \"nom\u00e9s \u00e9s neula\", et repeteixes mentre corres travessant la blanca cortina i a les orelles et ressona, incessant, el cor enfollidor de mil veus impossibles.</p><p style=\"text-align: justify;\">Les primeres cases apareixen de cop entre la broma. T'atures a l'inici del carrer major i t'esforces per apaivagar la respiraci\u00f3 desbocada. Ossos nom\u00e9s \u00e9s un poble per\u00f2 no deixen de ser massa cases, desenes de rostres que t'observen amb les seves finestres ombr\u00edvoles i semblen riure amb les seves boques fetes de porta.</p>",
                     "links": []
                 },
                 {
@@ -1467,7 +1467,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Recorres amb passes precipitades els carrers negats de boira. Ni que disposessis de diverses nits podries escorcollar totes les cases.</p><p style=\"text-align: justify;\">Al costat del petit cementiri s'aixeca una caseta amb sortida directa a ell; suposes que hi deu viure l'enterramorts. Just al costat, com si depenguessin l'una de l'altra, s'aixeca una casa una mica m\u00e9s ufanosa amb un bast\u00f3 d'Asclepi, el s\u00edmbol de la medicina, pintat damunt l'entrada. Deu ser l'habitatge del cirurgi\u00e0, a jutjar per la infinitat d'estris esmolats alineats a les parets que entreveus per les finestres de la planta baixa. La carnisseria es troba en un carrer\u00f3 secundari; el seu ampli finestral exhibeix un taulell brut i una filera de b\u00e8sties esquarterades que hi pengen al darrere. Al final d'aquest mateix carrer\u00f3 hi ha<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;una casa envoltada per una \u00e0mplia franja de jard\u00ed. Un r\u00e8tol de fusta penjat d'un pal al costat del cam\u00ed d'entrada diu: <i>herboristeria</i>.</span></p><p style=\"text-align: justify;\">On buscar\u00e0s?</p>",
+                    "text": "<p style=\"text-align: justify; \">Recorres amb passes precipitades els carrers negats de boira. Ni que disposessis de diverses nits podries escorcollar totes les cases.</p><p style=\"text-align: justify;\">Al costat del petit cementiri s'alça una caseta amb sortida directa al camp de tombes; suposes que hi deu viure l'enterramorts. Just al costat, com si depenguessin l'una de l'altra, s'aixeca una casa una mica m\u00e9s ufanosa amb un bast\u00f3 d'Asclepi, el s\u00edmbol de la medicina, pintat damunt l'entrada. Deu ser l'habitatge del cirurgi\u00e0, a jutjar per la infinitat d'estris esmolats alineats a les parets que entreveus per les finestres de la planta baixa. La carnisseria es troba en un carrer\u00f3 secundari; el seu ampli finestral exhibeix un taulell brut i una filera de b\u00e8sties esquarterades penjades al darrere. Al final d'aquest mateix carrer\u00f3 hi ha<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;una casa envoltada per una \u00e0mplia franja de jard\u00ed. Un r\u00e8tol de fusta penjat d'un pal al costat del cam\u00ed d'entrada diu: <i>herboristeria</i>.</span></p><p style=\"text-align: justify;\">On buscar\u00e0s?</p>",
                     "links": [
                         {
                             "text": "<p>A casa de l'enterramorts</p>",
@@ -1506,10 +1506,10 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">La porta de la casa del cirurgi\u00e0 \u00e9s tancada amb clau; per sort, aconsegueixes entrar per una finestra.</p><p style=\"text-align: justify;\">A dins s'hi respira l'ordre propi d'alg\u00fa dedicat a una professi\u00f3 m\u00e8dica. Tot i que la casa \u00e9s gran i pel que sembla tamb\u00e9 l'ocupa la seva fam\u00edlia, c<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">ada objecte sembla ocupar el lloc apropiat. </span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Procedeixes a inspeccionar cada rac\u00f3; calaixos, armaris i vitrines s'obren a les teves mans fren\u00e8tiques per\u00f2 no trobes res que no hagu\u00e9s de ser-hi. Al quir\u00f2fan tampoc no hi trobes res m\u00e9s que una taula de fusta polida, fileres de tota mena d'estris esmolats penjats a les parets, prestatges plens de draps nets i una llar de foc amb una olla de metall posada sobre un munt de cendra freda.</span></p><p style=\"text-align: justify;\">Et portes les mans al cap amb desesperaci\u00f3 quan t'adones que mai no trobar\u00e0s el que busques. Potser si disposessis de vint persones o de tot el temps del m\u00f3n; per\u00f2 no \u00e9s el cas.</p>",
+                    "text": "<p style=\"text-align: justify;\">La porta de la casa del cirurgi\u00e0 està tancada amb clau; per sort, aconsegueixes entrar per una finestra.</p><p style=\"text-align: justify;\">A dins s'hi respira l'ordre propi d'alg\u00fa dedicat a una professi\u00f3 m\u00e8dica. Tot i que la casa \u00e9s gran i pel que sembla tamb\u00e9 l'ocupa la seva fam\u00edlia, c<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">ada objecte sembla ser al lloc apropiat. </span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Procedeixes a inspeccionar cada rac\u00f3; calaixos, armaris i vitrines s'obren a les teves mans fren\u00e8tiques per\u00f2 no trobes res que no hagu\u00e9s de ser-hi. Al quir\u00f2fan tampoc no hi trobes res m\u00e9s que una taula de fusta polida, fileres de tota mena d'estris esmolats penjats a les parets, prestatges plens de draps nets i una llar de foc amb una olla de metall posada sobre un munt de cendra.</span></p><p style=\"text-align: justify;\">Et portes les mans al cap amb desesperaci\u00f3 quan t'adones que mai no trobar\u00e0s el que busques. Potser si disposessis de vint persones o de tot el temps del m\u00f3n; per desgràcia, no \u00e9s el cas.</p>",
                     "links": [
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": []
@@ -1527,7 +1527,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">Quan entres a la carnisseria et colpeja la pudor c\u00e0lida i enganxosa de la sang i la carn poc fresca. No passes gaire temps remenant la botiga pudent: \u00e9s improbable que ning\u00fa amagui res en un espai p\u00fablic. Decideixes centrar-te al pis de dalt; p<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">uges els esglaons de dos en dos i corres fins a l'estan\u00e7a del fons del passad\u00eds. Els taulons de fusta del passad\u00eds cruixen i es bellugen sota els teus peus. </span></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Passeges el fanal per la foscor per desemmascarar les diferents peces de mobiliari:&nbsp;</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">un cavallet de pintor amb un llen\u00e7 en blanc, un llit amb m\u00e0rfega de palla, un armari feixuc, oblic respecte a la paret, i una taula damunt la qual penja el retrat d'una dona jove, amb una expressi\u00f3 a mig cam\u00ed entre la dol\u00e7or i la tristesa.</span></p>",
+                    "text": "<p style=\"text-align: justify;\">Quan entres a la carnisseria et colpeja la fortor c\u00e0lida i enganxosa de la sang i la carn poc fresca. No passes gaire temps remenant la botiga pudent: \u00e9s improbable que ning\u00fa amagui res en un espai p\u00fablic. Decideixes centrar-te al pis de dalt; p<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">uges els esglaons de dos en dos i corres fins a l'estan\u00e7a del fons del passad\u00eds. Els taulons de fusta cruixen i es bellugen sota els teus peus. </span></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Passeges el fanal per la foscor per desemmascarar les diferents peces de mobiliari:&nbsp;</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">un cavallet de pintor amb un llen\u00e7 en blanc, un llit amb m\u00e0rfega de palla, un armari feixuc, oblic respecte a la paret, i una taula damunt la qual penja el retrat d'una dona jove, amb una expressi\u00f3 a mig cam\u00ed entre la dol\u00e7or i la tristesa.</span></p>",
                     "links": [
                         {
                             "text": "<p>Despenges el quadre</p>",
@@ -1566,10 +1566,10 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Travesses el jard\u00ed i proves la porta de l'herboristeria. \u00c9s tancada. Per sort, a la part del darrere hi trobes una porteta mal tancada que et permet entrar.</p><p style=\"text-align: justify; \">La porta dona a un laboratori on s'amunteguen volums de bot\u00e0nica, gots, tubs, ampolles i altres instruments d'\u00fas incomprensible per a tu. Pomets secs de diferents plantes pengen de cordes esteses a prop del sostre i pots amb grapats de fulles i p\u00f3lvores s'alineen en prestatges interminables. \u00c9s una estan\u00e7a petita, per\u00f2 a causa del desordre trigues molt a escorcollar-la. No hi trobes res.</p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">T'atures a considerar si hauries de mirar a la resta de la casa o potser provar en una altra, quan t'adones que no importa. No tens ni idea d'on buscar. Facis el que facis, les teves probabilitats d'\u00e8xit s\u00f3n pr\u00e0cticament nul\u00b7les.</span></p>",
+                    "text": "<p style=\"text-align: justify; \">Travesses el jard\u00ed i proves la porta de l'herboristeria. Tancada! Per sort, a la part del darrere hi trobes una portella oberta que et permet entrar.</p><p style=\"text-align: justify; \">La porta dona a un laboratori on s'amunteguen volums de bot\u00e0nica, gots, tubs, ampolles i altres instruments d'\u00fas incomprensible per a tu. Poms secs de diferents plantes pengen de cordes esteses a prop del sostre i pots amb grapats de fulles i p\u00f3lvores s'alineen en lleixes interminables. \u00c9s una estan\u00e7a petita, per\u00f2 a causa del desordre trigues molt a escorcollar-la. No hi trobes res.</p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">T'atures a considerar si hauries de mirar a la resta de la casa o potser provar en una altra, quan t'adones que és igual. No tens ni idea d'on buscar. Facis el que facis, les teves probabilitats d'\u00e8xit s\u00f3n pr\u00e0cticament nul\u00b7les.</span></p>",
                     "links": [
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": []
@@ -1587,10 +1587,10 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Empenys la porta de la casa de l'enterramorts per\u00f2 \u00e9s ben tancada; en canvi, trobes oberta la porta que dona al cementiri.&nbsp;</p><p style=\"text-align: justify;\">A l'interior del petit habitatge hi regna l'austeritat d'alg\u00fa que viu sol.<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;No sembla haver-hi cap objecte que no compleixi una funci\u00f3 pr\u00e0ctica; cap ornament, cap tocat que alteri la sobrietat imperant. No trigues gaire a comprovar el menjador i el dormitori, sense \u00e8xit.</span></p><p style=\"text-align: justify;\">Et costa una mica m\u00e9s de temps buscar al taller. \u00c9s ple de taulons de diverses mides, sacs de serradures, eines de fusteria i pics, pales i galledes amb incrustacions de fang. Tanmateix, tampoc no trobes el que busques en aquesta avantsala del cementiri.</p><p style=\"text-align: justify;\">L'escorcoll infructu\u00f3s t'ha minat la moral. Intentes ordenar els teus pensaments per\u00f2 les idees se t'amunteguen al cap sense solta ni volta. Ossos et sembla, de sobte, immens.</p>",
+                    "text": "<p style=\"text-align: justify; \">Empenys la porta de la casa de l'enterramorts per\u00f2 \u00e9s ben tancada; en canvi, trobes oberta la porta que dona al cementiri.&nbsp;</p><p style=\"text-align: justify;\">A l'interior del petit habitatge hi regna l'austeritat d'alg\u00fa que viu sol.<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;No sembla haver-hi cap objecte que no compleixi una funci\u00f3 pr\u00e0ctica; cap ornament, cap detall que alteri la sobrietat imperant. No trigues gaire a comprovar el menjador i el dormitori, sense \u00e8xit.</span></p><p style=\"text-align: justify;\">Et costa una mica m\u00e9s de temps buscar al taller. \u00c9s ple de taulons de diverses mides, sacs de serradures, eines de fusteria i pics, pales i galledes amb incrustacions de fang. Tanmateix, tampoc trobes el que busques en aquesta avantsala del cementiri.</p><p style=\"text-align: justify;\">L'escorcoll infructu\u00f3s t'ha minat la moral. Intentes ordenar els teus pensaments per\u00f2 les idees se t'amunteguen al cap sense solta ni volta. Ossos et sembla, de sobte, immens.</p>",
                     "links": [
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": []
@@ -1608,7 +1608,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">El dolor \u00e9s breu. Quan el teu cos es dissol en una troca esfilagarsada de vapor, el crit ignomini\u00f3s de la broma deixa de lacerar-te. T'eleves al costat de les mil i una \u00e0nimes que van morir abans; les teves possessions, els teus afanys i les teves inquietuds terrenals queden enrere. Ets neula. Ara, el seu coneixement i els seus anhels tamb\u00e9 s\u00f3n els teus.</p><p style=\"text-align: justify; \">Tanmateix, la vostra joia \u00e9s incompleta. Hi ha un objecte que, posat al seu degut lloc, encara us pot retornar a l'abjecta pres\u00f3 d'entremons on heu llanguit durant segles.&nbsp;<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">El cor del guardi\u00e0.</span></p><p style=\"text-align: justify; \">T'uneixes a la recerca que van iniciar les teves germanes. Continuareu escombrant la terra, pam a pam, nit rere nit, amb un fervor incansable; quan us faltin les forces, els cossos que consumiu us les retornaran. No parareu fins a trobar-lo.&nbsp;</p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">El cor del guardi\u00e0. F</span>ins que no sigui la vostra salvaci\u00f3, ser\u00e0 la vostra condemna.</p>",
+                    "text": "<p style=\"text-align: justify; \">El dolor \u00e9s breu. Quan el teu cos es dissol en un garbuix de filaments vaporosos, el crit ignomini\u00f3s de la broma deixa de lacerar-te. T'eleves al costat de les mil i una \u00e0nimes que van morir abans; les teves possessions, els teus afanys i les teves inquietuds terrenals queden enrere. Ets neula. Ara, el seu coneixement i els seus anhels tamb\u00e9 s\u00f3n els teus.</p><p style=\"text-align: justify; \">Tanmateix, la vostra joia \u00e9s incompleta. Hi ha un objecte que, posat al seu degut lloc, encara us pot retornar a l'abjecta pres\u00f3 d'entremons on heu llanguit durant segles.&nbsp;<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">El cor del guardi\u00e0.</span></p><p style=\"text-align: justify; \">T'uneixes a la recerca que van iniciar les teves germanes. Continuareu escombrant la terra, pam a pam, nit rere nit, amb un fervor incansable; quan us faltin les forces, els cossos que consumiu us les retornaran. No parareu fins a trobar-lo.&nbsp;</p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">El cor del guardi\u00e0. F</span>ins que no sigui la vostra salvaci\u00f3, ser\u00e0 la vostra condemna.</p>",
                     "links": []
                 },
                 {
@@ -1628,7 +1628,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Despenges el quadre i al darrere hi trobes un compartiment excavat a la paret que cont\u00e9 un saquet d'arpillera. L'agafes amb un moviment \u00e0vid, com si el volguessis arrencar del lloc. </p><p style=\"text-align: justify; \">En obrir-lo, la decepci\u00f3 et colpeja.&nbsp;<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">A dins nom\u00e9s hi ha un grapat de monedes d'or que dringuen en caure-te de la m\u00e0. Els estalvis del carnisser.</span></p>",
+                    "text": "<p style=\"text-align: justify; \">Despenges el quadre i al darrere trobes un compartiment excavat a la paret que cont\u00e9 un saquet de xarpellera. L'agafes amb un moviment \u00e0vid, com si el volguessis arrencar del lloc. </p><p style=\"text-align: justify; \">En obrir-lo, la decepci\u00f3 et colpeja.&nbsp;<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">A dins nom\u00e9s hi ha un grapat de monedes d'or que dringuen en caure-te de la m\u00e0. Els estalvis del carnisser.</span></p>",
                     "links": []
                 },
                 {
@@ -1650,7 +1650,7 @@
                             "compare_with_value": "0"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Tanmateix, encara et negues a rendir-te.</span><br></p>",
+                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Tanmateix, et negues a rendir-te encara.</span><br></p>",
                     "links": []
                 },
                 {
@@ -1702,7 +1702,7 @@
                             ]
                         },
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": [
@@ -1734,7 +1734,7 @@
                         }
                     ],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">Quan aixeques el primer dels taulons, la resplendor vermellosa que en surt de sota et fa pensar que hi ha brases enceses al subs\u00f2l. Trigues un instant a adonar-te que en realitat es tracta d'una gemma ovalada i brillant.</p><p style=\"text-align: justify;\">L'agafes per inspeccionar-la. \u00c9s un oval tan polit com una gota d'aigua, resplendent com carbons encesos. Est\u00e0 solcada per vetes d'un vermell viu el fulgor de les quals inunda l'estan\u00e7a de clarobscurs dansaires i hipn\u00f2tics.</p><p style=\"text-align: justify;\">En tens la certesa tan bon punt la veus. Has trobat el cor del guardi\u00e0!</p>",
+                    "text": "<p style=\"text-align: justify;\">Quan aixeques el primer dels taulons, la resplendor vermellosa que emana de sota et fa pensar que hi ha brases enceses al subs\u00f2l. Trigues un instant a adonar-te que en realitat es tracta d'una gemma ovalada i brillant.</p><p style=\"text-align: justify;\">L'agafes per inspeccionar-la. \u00c9s un oval tan polit com una gota d'aigua, resplendent com carbons encesos. Est\u00e0 solcada per vetes d'un vermell viu, el fulgor de les quals inunda l'estan\u00e7a de clarobscurs dansaires i hipn\u00f2tics.</p><p style=\"text-align: justify;\">En tens la certesa tan bon punt la veus. Has trobat el cor del guardi\u00e0!</p>",
                     "links": [
                         {
                             "text": "<p>Corres cap al nord</p>",
@@ -1755,7 +1755,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Aparts l'armari feixuc. Al darrere hi trobes mitja dotzena de llen\u00e7os; repeticions malaltisses de la dona del quadre, mateixa postura, mateixa expressi\u00f3 trista als ulls. Totes et miren de cara, com si s'apiadessin de tu.</p>",
+                    "text": "<p style=\"text-align: justify; \">Apartes l'armari feixuc. Al darrere hi trobes mitja dotzena de llen\u00e7os; repeticions malaltisses de la dona del quadre, mateixa postura, mateixa expressi\u00f3 trista als ulls. Totes et miren de cara, com si s'apiadessin de tu.</p>",
                     "links": []
                 },
                 {
@@ -1766,7 +1766,7 @@
                             "compare_with_value": "1"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Pels teus intents in\u00fatils de trobar una cosa que mai no trobar\u00e0s.</span><br></p>",
+                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Pels teus intents in\u00fatils de trobar l'impossible.</span><br></p>",
                     "links": []
                 },
                 {
@@ -1777,7 +1777,7 @@
                             "compare_with_value": "0"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Tanmateix, encara et negues a rendir-te.</span><br></p>",
+                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Tanmateix, et negues a rendir-te encara.</span><br></p>",
                     "links": []
                 },
                 {
@@ -1829,7 +1829,7 @@
                             ]
                         },
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": [
@@ -1852,7 +1852,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Quan aixeques la m\u00e0rfega cau un tros de paper d'un dels llistons del somier. El reculls. \u00c9s una fotografia de la dona del quadre,&nbsp; mateixa postura, mateixa expressi\u00f3 al rostre, potser una mica m\u00e9s jovial.</p>",
+                    "text": "<p style=\"text-align: justify; \">Quan aixeques la m\u00e0rfega cau un tros de paper d'un dels llistons del somier. El reculls. \u00c9s una fotografia de la dona del quadre,&nbsp; mateixa postura, mateixa expressi\u00f3 al rostre, potser fins i tot una mica m\u00e9s jovial.</p>",
                     "links": []
                 },
                 {
@@ -1863,7 +1863,7 @@
                             "compare_with_value": "1"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Un rostre que s'enterboleix rere el vel de la teva desesperaci\u00f3 quan t'adones que vas fent tombs i que la neula creix molt m\u00e9s de pressa del que una sola persona pot buscar.</span><br></p>",
+                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Un rostre que s'enterboleix rere el vel de la teva desesperaci\u00f3 quan t'adones que vas fent tombs i que la neula s'expandeix m\u00e9s de pressa del que una sola persona pot buscar.</span><br></p>",
                     "links": []
                 },
                 {
@@ -1874,7 +1874,7 @@
                             "compare_with_value": "0"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Tanmateix, encara et negues a rendir-te.</span><br></p>",
+                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Tanmateix, et negues a rendir-te encara.</span><br></p>",
                     "links": []
                 },
                 {
@@ -1926,7 +1926,7 @@
                             ]
                         },
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": [
@@ -1949,10 +1949,10 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">En aixecar la m\u00e0rfega cau dels llistons del somier una petita fotografia. Mostra la mateixa dona del quadre, per\u00f2 a la fotografia la seva expressi\u00f3 \u00e9s una mica m\u00e9s jovial. Un amor secret del carnisser, potser? Un \u00e9sser estimat que la neula ja es va endur?&nbsp;</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Sents que est\u00e0s xafardejant on no et correspon. D</span>eixes la fotografia al seu lloc i surts de la casa.</p>",
+                    "text": "<p style=\"text-align: justify;\">En aixecar la m\u00e0rfega cau dels llistons del somier una petita fotografia. Mostra la mateixa dona del quadre, per\u00f2 a la fotografia la seva expressi\u00f3 \u00e9s m\u00e9s jovial. Un amor secret del carnisser, potser? Un \u00e9sser estimat que la neula ja es va endur?&nbsp;</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Sents que est\u00e0s xafardejant on no et correspon. D</span>eixes la fotografia al seu lloc i surts de la casa.</p>",
                     "links": [
                         {
-                            "text": "<p>Prens el cam\u00ed del nord</p>",
+                            "text": "<p>Agafes el cam\u00ed del nord</p>",
                             "destination_scene_id": 19626,
                             "consequences": [],
                             "conditions": []
@@ -1970,7 +1970,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">Tanques els ulls i t'abandones a l'inevitable. </p><p style=\"text-align: justify;\">Aleshores s'aixeca un vent sobtat i, des d'<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">algun lloc entre les tenebres de les teves parpelles, s'eleva una veu serena, andr\u00f2gina i atemporal:</span></p><p style=\"text-align: justify;\">\"Aixeca't. Per la teva ofrena has de continuar\".</p><p style=\"text-align: justify;\">Notes el cap m\u00e9s clar. El lament infernal que et cisellava ha emmudit. Obres els ulls. El fanal fa lluir el fang del corriol i dona color als arbustos que gosen treure el cap de la<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">foscor. La neula s'ha obert i sura en parracs dispersos... de moment.</span></p>",
+                    "text": "<p style=\"text-align: justify;\">Tanques els ulls i t'abandones a l'inevitable. </p><p style=\"text-align: justify;\">Aleshores s'aixeca un vent sobtat i, des d'<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">algun lloc entre les tenebres de darrere les teves parpelles, s'eleva una veu serena, andr\u00f2gina i atemporal:</span></p><p style=\"text-align: justify;\">\"Aixeca't. Per la teva ofrena has de continuar\".</p><p style=\"text-align: justify;\">Notes el cap m\u00e9s clar. El lament infernal que et cisellava ha emmudit. Obres els ulls. El fanal fa lluir el fang del camí i dona color als arbustos que gosen sobreposar-se a<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\"> la foscor. La neula s'ha dissipat i, ara per ara, sura en parracs dispersos al teu voltant...</span></p>",
                     "links": [
                         {
                             "text": "<p>T'aixeques</p>",
@@ -2034,7 +2034,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Surts al carrer i t'allunyes pel cam\u00ed del nord for\u00e7ant les cames m\u00e9s enll\u00e0 de l'esgotament. La neula cobreix el corriol d'un blanc s\u00f2lid i l'aire, enganx\u00f3s i humit, et pesa als pulmons. El fanal refulgeix a la teva m\u00e0 i el cor del guardi\u00e0 al teu sarr\u00f3; tanmateix, la seva resplendor mor de seguida a la broma, \u00e0vida de llum i prenyada de les veus infernals que se t'amunteguen al cap i amenacen de fer-lo esclatar.</p>",
+                    "text": "<p style=\"text-align: justify; \">Surts al carrer i t'allunyes pel cam\u00ed del nord for\u00e7ant les cames m\u00e9s enll\u00e0 de l'esgotament. La neula cobreix el camí de sòlid blanc i l'aire, enganx\u00f3s i humit, et pesa als pulmons. El fanal refulgeix a la teva m\u00e0 i el cor del guardi\u00e0 al teu sarr\u00f3; tanmateix, la seva resplendor mor de seguida a la broma, \u00e0vida de llum i prenyada de les veus infernals que se t'amunteguen al cap i amenacen de fer-lo esclatar.</p>",
                     "links": [
                         {
                             "text": "<p>Continues endavant</p>",
@@ -2055,7 +2055,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">La nit al teu voltant torna a ser quieta. La lluna creixent brilla en un cel net i no sents res m\u00e9s que el batec de la teva sang.</p><p style=\"text-align: justify; \">Alces el fanal per escrutar el corriol; continua fins a perdre's en la penombra. A l'aire hi notes, molt t\u00e8nue, la pudor putrefacta d'aigua estancada. A un costat del cam\u00ed, gaireb\u00e9 fora de l'abast de la teva llum, distingeixes la silueta allargada d'una fita de pedra clavada a terra.</p><p style=\"text-align: justify; \">Alguna cosa passa per davant de la lluna i la seva claror minva per un instant. Un bra\u00e7 de neula.</p>",
+                    "text": "<p style=\"text-align: justify; \">La nit torna a ser quieta. La lluna creixent brilla en un cel net i no sents res m\u00e9s que el batec de la teva sang.</p><p style=\"text-align: justify; \">Alces el fanal per inspeccionar el camí; continua fins a perdre's en la penombra. A l'aire hi notes, molt t\u00e8nue, la pudor d'aigua estancada. A un costat del cam\u00ed, gaireb\u00e9 fora de l'abast de la teva llum, distingeixes la silueta allargada d'una fita de pedra clavada a terra.</p><p style=\"text-align: justify; \">Alguna cosa passa per davant la lluna i la seva claror minva per un instant. Un bra\u00e7 de neula.</p>",
                     "links": [
                         {
                             "text": "<p>Investigues la fita</p>",
@@ -2087,7 +2087,7 @@
                         }
                     ],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">La teva m\u00e0 remena a cegues dins el sarr\u00f3 i es tanca al voltant de la creu de bronze. Amb l'\u00faltim bri de voluntat, l'alces; obres la boca, per\u00f2 la teva veu \u00e9s un gargoteig ofegat. Finalment, t'esfondres.&nbsp;</p><p style=\"text-align: justify; \">Per\u00f2 el silenci que segueix no \u00e9s el de la inconsci\u00e8ncia.</p><p style=\"text-align: justify; \">Obres els ulls. L'erm est\u00e0 en completa quietud; de la neula nom\u00e9s en queden alguns circells que dansen i s'entortolliguen amb els \u00faltims alens d'una brisa inesperada, que tamb\u00e9 dispersa la pols verdosa a qu\u00e8 ha quedat redu\u00efda la creu de bronze.</p>",
+                    "text": "<p style=\"text-align: justify; \">La teva m\u00e0 furga, frenètica, dins el sarr\u00f3 i es tanca al voltant de la creu de bronze. Amb l'\u00faltim bri de voluntat, l'alces; obres la boca, per\u00f2 la teva veu \u00e9s ara un balbuceig ofegat. Finalment, t'esfondres.&nbsp;</p><p style=\"text-align: justify; \">Per\u00f2 el silenci que segueix no \u00e9s el de la inconsci\u00e8ncia.</p><p style=\"text-align: justify; \">Obres els ulls. L'erm est\u00e0 en completa quietud; de la neula nom\u00e9s en queden alguns circells que dansen i s'entortolliguen amb l'últim alè d'una brisa inesperada, que tamb\u00e9 dispersa la pols verdosa a qu\u00e8 ha quedat redu\u00efda la creu de bronze.</p>",
                     "links": []
                 },
                 {
@@ -2137,7 +2137,7 @@
                             ]
                         },
                         {
-                            "text": "<p>Tornes sobre les teves passes</p>",
+                            "text": "<p>Tornes enrere</p>",
                             "destination_scene_id": 20272,
                             "consequences": [],
                             "conditions": [
@@ -2175,7 +2175,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Recorres les ru\u00efnes submergides en una neula cada cop m\u00e9s densa. A la llunyania ressona un lament constant i mon\u00f2ton, com si un vent de mil veus acaron\u00e9s la desolaci\u00f3 de l'erm. T'esforces per ignorar-lo, perqu\u00e8 no bufa gens de vent i l'alternativa \u00e9s massa aterridora.</p><p style=\"text-align: justify;\">Sota la llum de la llanterna les ru\u00efnes apareixen com rectangles de murs baixos i suavitzats per segles de pluja. Nom\u00e9s una construcci\u00f3 s'al\u00e7a encara per damunt del teu cap. Treus el cap per l'obertura on temps enrere hi devia haver una porta i el cor et fa un salt. </p><p style=\"text-align: justify;\">Hi ha una criatura a l'interior!</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Sospires d'alleujament quan t'adones que nom\u00e9s \u00e9s una est\u00e0tua d'uns sis pams d'al\u00e7ada, situada al fons de l'edifici.</span></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">T'hi fixes que, adossada a un costat de l'entrada, hi ha una safata amb sorra fina on alg\u00fa ha dibuixat un arc amb el dit:</span></p><p></p>",
+                    "text": "<p style=\"text-align: justify; \">Recorres les ru\u00efnes submergides en una neula cada cop m\u00e9s densa. A la llunyania ressona un lament constant i mon\u00f2ton, com si un vent de mil veus acaron\u00e9s la desolaci\u00f3 de l'erm. T'esforces per ignorar-lo, perqu\u00e8 no bufa ni una brisa i l'alternativa \u00e9s massa aterridora.</p><p style=\"text-align: justify;\">Sota la llum de la llanterna les ru\u00efnes apareixen com rectangles de murs baixos i suavitzats per segles de pluja. Nom\u00e9s una construcci\u00f3 s'al\u00e7a encara més amunt de l'alçada d'una persona. Treus el cap per l'obertura on temps enrere hi devia haver una porta i el cor et fa un salt. </p><p style=\"text-align: justify;\">Hi ha un nen a l'interior!</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Sospires d'alleujament quan t'adones que nom\u00e9s \u00e9s una est\u00e0tua d'uns sis pams d'al\u00e7ada, situada al fons de l'edifici.</span></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Et fixes que, adossada a un costat de l'entrada, hi ha una safata de sorra fina, on alg\u00fa ha dibuixat un arc amb el dit:</span></p><p></p>",
                     "links": []
                 },
                 {
@@ -2226,7 +2226,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">Dins el forat<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;hi trobes una petita creu de bronze, corcada per un rovell verd\u00f3s i amb prou feines visible sota la runa. T\u00e9 el bra\u00e7 superior en forma d'ansa, cosa que et crida l'atenci\u00f3.</span></p>",
+                    "text": "<p style=\"text-align: justify;\">Dins el forat<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;trobes una petita creu de bronze, coberta per un rovell verd\u00f3s i amb prou feines visible sota la runa. T\u00e9 el bra\u00e7 superior en forma d'ansa, cosa que et crida l'atenci\u00f3.</span></p>",
                     "links": []
                 },
                 {
@@ -2303,7 +2303,7 @@
                             "compare_with_value": "1"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify;\">Agafes la creu i te la guardes amb cura al sarr\u00f3.</p>",
+                    "text": "<p style=\"text-align: justify;\">Agafes la creu i la deses amb cura al sarr\u00f3.</p>",
                     "links": []
                 },
                 {
@@ -2314,7 +2314,7 @@
                             "compare_with_value": "0"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify;\">Quan la treus del forat, la creu es desf\u00e0 i a les teves mans no hi queda res m\u00e9s que un munt de rovell verd\u00f3s.</p>",
+                    "text": "<p style=\"text-align: justify;\">Quan la treus del forat, la creu es desf\u00e0 i a les teves mans no hi resta res m\u00e9s que un munt de polsim verd\u00f3s.</p>",
                     "links": []
                 },
                 {
@@ -2363,10 +2363,10 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<div style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Amb l'\u00faltim sospir trobes el crucifix sota la camisa. Incapa\u00e7 d'al\u00e7ar-lo, l'estrenys contra el pit com si aquest tros de fusta sagrada fos el teu \u00faltim vincle amb aquest m\u00f3n. A la boca hi pren forma un vell salm, que mantens fins que la teva consci\u00e8ncia es disgrega i es perd en un mar de veus infernals.</span></div>",
+                    "text": "<div style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Amb l'\u00faltim sospir trobes el crucifix sota la camisa. Incapa\u00e7 d'al\u00e7ar-lo, l'estrenys contra el pit com si aquest tros de fusta sagrada fos el teu \u00faltim vincle amb aquest m\u00f3n. A la teva boca pren forma un vell salm, que mantens fins que la consci\u00e8ncia se't disgrega i es perd en un mar de veus infernals.</span></div>",
                     "links": [
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": [
@@ -2377,7 +2377,7 @@
                             ]
                         },
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 20265,
                             "consequences": [],
                             "conditions": [
@@ -2400,10 +2400,10 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">La teva m\u00e0 s'aferra a la tosca capseta que cont\u00e9 l'os de Santa Teresa i amb l'\u00faltim al\u00e8 l'estires fora del sarr\u00f3.</p><p style=\"text-align: justify; \">No serveix de res.</p><p style=\"text-align: justify; \">La neula continua estrenyent la seva abra\u00e7ada fantasmal i els seus laments odiosos trepanen cada cop m\u00e9s endins del teu cap, ofegant els teus pensaments, engolint el que ets.&nbsp;<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Incapa\u00e7 de sostenir-la m\u00e9s temps, deixes caure la rel\u00edquia. La capseta s'obre contra el terra i l'os, embolicat en el seu tros de tela gastada, rodola pel fang. Ho veus com a trav\u00e9s d'un n\u00favol de colors i dediques l'\u00faltim pensament a preguntar-te si se'l menjar\u00e0 alguna bestiola abans que arribi a podrir-se.</span></p>",
+                    "text": "<p style=\"text-align: justify; \">La teva m\u00e0 s'aferra a la tosca capseta que cont\u00e9 l'os de Santa Teresa i amb l'\u00faltim al\u00e8 l'estires fora del sarr\u00f3.</p><p style=\"text-align: justify; \">No serveix de res.</p><p style=\"text-align: justify; \">La neula continua estrenyent la seva abra\u00e7ada fantasmal i els seus laments odiosos trepanen cada cop m\u00e9s endins del teu cap, ofegant els teus pensaments, devorant tot el que ets.&nbsp;<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Incapa\u00e7 de sostenir-la m\u00e9s temps, deixes caure la rel\u00edquia. La capseta s'obre en xocar contra terra i l'os, embolicat en un parrac de tela gastada, rodola pel fang. Ho veus com a trav\u00e9s d'un n\u00favol de colors i, sense saber ben bé per què, dediques l'\u00faltim pensament a preguntar-te si se'l menjar\u00e0 alguna bestiola abans que arribi a podrir-se.</span></p>",
                     "links": [
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": [
@@ -2414,7 +2414,7 @@
                             ]
                         },
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 20265,
                             "consequences": [],
                             "conditions": [
@@ -2437,7 +2437,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Aparts la porta a un costat i amb la llanterna espantes la foscor.</p><p style=\"text-align: justify;\">L'estan\u00e7a \u00e9s petita i pel que sembla est\u00e0 ocupada. Al fons distingeixes un ja\u00e7 de palla fresca i damunt les restes d'un banc de cuina hi trobes uns pans secs i mitja dotzena d'ampolles de vidre t\u00e8rbol. Vi.</p><p style=\"text-align: justify;\">Tens gana i set despr\u00e9s d'un llarg dia de marxa i, al cap i a la fi, ets en una posada. Tanmateix, la teva honradesa t'impedeix endur-te res sense pagar i nom\u00e9s tens monedes per a una de les dues coses.</p>",
+                    "text": "<p style=\"text-align: justify; \">Apartes la porta a un costat i amb la llanterna espantes la foscor.</p><p style=\"text-align: justify;\">L'estan\u00e7a \u00e9s petita i pel que sembla est\u00e0 habitada. Al fons distingeixes un ja\u00e7 de palla fresca i damunt les restes d'un banc de cuina trobes fogasses de pa sec i mitja dotzena d'ampolles de vidre t\u00e8rbol. Vi.</p><p style=\"text-align: justify;\">Tens gana i set despr\u00e9s d'un llarg dia de marxa i, al cap i a la fi, ets en una posada. Tanmateix, la teva honradesa t'impedeix endur-te res sense pagar i nom\u00e9s tens monedes per a una de les dues coses.</p>",
                     "links": [
                         {
                             "text": "<p>Agafes el pa</p>",
@@ -2464,7 +2464,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Observes les lloses de pedra i els seus gravats suavitzats pels anys. La majoria contenen diverses generacions de la mateixa fam\u00edlia. Probablement, els seus noms gaireb\u00e9 il\u00b7legibles \u00e9s tot el que queda de la seva mem\u00f2ria.</p><p style=\"text-align: justify; \">A terra, davant d'una de les criptes, detectes les ratllades inconfusibles que ha deixat la llosa en ser moguda.</p>",
+                    "text": "<p style=\"text-align: justify; \">Observes les lloses de pedra i els seus gravats esborrats pels anys. La majoria contenen diverses generacions de la mateixa fam\u00edlia. Probablement, els seus noms gaireb\u00e9 il\u00b7legibles \u00e9s tot el que resta de la seva mem\u00f2ria.</p><p style=\"text-align: justify; \">A terra, davant d'una de les criptes, detectes les ratllades inconfusibles que ha deixat la llosa en ser moguda.</p>",
                     "links": [
                         {
                             "text": "<p>Puges al campanar</p>",
@@ -2513,7 +2513,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">El sostre del campanar s'ha esfondrat. La campana jeu a terra com un munt de metall inerme entre trossos de fusta i pedra.</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">T'acostes a la vora de la torre i observes les teulades d'Ossos</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;sota el cel puntejat d'estrelles. M\u00e9s enll\u00e0 dels seus l\u00edmits albires com una</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;neula molt baixa desplega els seus parracs com bra\u00e7os intangibles per l'erm. Sembla emanar d'un lloc concret no gaire lluny del poble. Mai no havies vist res igual.</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">En una de les cases allunyades del carrer major titil\u00b7la una&nbsp;</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">llum.</span></p>",
+                    "text": "<p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">El sostre del campanar s'ha esfondrat. La campana jau a terra; un munt de metall inerme entre trossos de fusta i pedra.</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">T'acostes a la vora de la torre i observes els teulats d'Ossos</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;sota el cel puntejat d'estrelles. M\u00e9s enll\u00e0 del l\u00edmit del poble albires com una</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;neula molt baixa desplega les seves filagarses com bra\u00e7os intangibles per l'erm. Sembla emanar d'un lloc concret no gaire lluny del poble. Mai no havies vist res igual.</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">En una de les cases allunyades del carrer major titil\u00b7la una&nbsp;</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">llum.</span></p>",
                     "links": [
                         {
                             "text": "Investigues l'origen de la neula",
@@ -2522,7 +2522,7 @@
                             "conditions": []
                         },
                         {
-                            "text": "<p>Vas cap a la llum</p>",
+                            "text": "<p>Et dirigeixes a la llum</p>",
                             "destination_scene_id": 19676,
                             "consequences": [],
                             "conditions": []
@@ -2540,7 +2540,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">Aturat davant del portal de l'esgl\u00e9sia hi trobes un home esprimatxat, de rostre llarg i angul\u00f3s, enfundat en una jaqueta gastada. Et mira amb ulls sorpresos des del fons de les conques. En una m\u00e0 porta un fanal; a l'altra, una palanca. D<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">esvia els ulls cap al carrer, on parracs d'una neula molt baixa avancen com si s'arrossegessin.</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;</span></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">\"Vingui amb mi\" diu,&nbsp; \"hi ha neula\".</span></p><p style=\"text-align: justify;\">Sense esperar resposta entra a l'esgl\u00e9sia i es dirigeix a<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;una de les criptes. Amb un cop sec de palanca, separa la llosa de la paret.</span></p><p style=\"text-align: justify;\">\"En parlarem a baix. Passi, l'hi prego! No tenim gaire temps\".<br></p>",
+                    "text": "<p style=\"text-align: justify;\">Davant del portal de l'esgl\u00e9sia trobes un home esprimatxat, de rostre llarg i angul\u00f3s, enfundat en una jaqueta gastada. Et mira amb ulls sorpresos des del fons de les conques. En una m\u00e0 porta un fanal; a l'altra, un alçaprem. D<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">esvia els ulls cap al carrer, on filagarses d'una neula molt baixa avancen com si s'arrosseguessin.</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;</span></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">\"Vingui amb mi\" diu,&nbsp; \"hi ha neula\".</span></p><p style=\"text-align: justify;\">Sense esperar resposta entra a l'esgl\u00e9sia i es dirigeix a<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;una de les criptes. Amb un cop sec d'alçaprem, separa la llosa de la paret.</span></p><p style=\"text-align: justify;\">\"Parlarem a baix. Passi, l'hi prego! No tenim gaire temps\".<br></p>",
                     "links": [
                         {
                             "text": "<p>El segueixes a l'interior de la cripta</p>",
@@ -2561,7 +2561,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">T'atures al centre de l'edifici i observes la neula que cau per la volta del sostre esfondrat. Malgrat el llarg abandonament i la molsa que s'amuntega a les esquerdes, encara hi perceps una certa solemnitat en la manera com els murs s'allarguen per convergir en la petita est\u00e0tua col\u00b7locada a l'extrem oposat a l'entrada.</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">En un dels murs laterals observes que hi ha tallat un forat de dos pams d'amplada, acabat en arc.</span></p>",
+                    "text": "<p style=\"text-align: justify; \">T'atures al centre de l'edifici i observes la neula caure per la volta del sostre esfondrat. Malgrat el llarg abandonament i la molsa que s'amuntega a les esquerdes, encara perceps certa solemnitat en la manera com els murs s'allarguen per convergir en la petita est\u00e0tua col\u00b7locada a l'extrem oposat a l'entrada.</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">En un dels murs laterals hi ha un forat de dos pams d'amplada, acabat en arc.</span></p>",
                     "links": [
                         {
                             "text": "<p>Investigues l'est\u00e0tua</p>",
@@ -2598,7 +2598,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">El rector et dirigeix una mirada trista per\u00f2 de convicci\u00f3 f\u00e8rria.</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">\"Jo nom\u00e9s em rendeixo als fets. Vaig confiar en la Creu i la Creu em va fallar. D\u00e9u \u00e9s feble en els s\u00edmbols moderns.&nbsp;</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">Ens hem obsessionat amb les formes i hem oblidat el que Ell \u00e9s de deb\u00f2, el que realment importa\". Calla, com si les seves paraules li fessin mal. \"Per sort, vaig aconseguir arrossegar-me fins aqu\u00ed\".</span></p><p style=\"text-align: justify; \">\"Qu\u00e8 vol dir?\"</p><p style=\"text-align: justify; \"><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">\"Ens trobem en el que queda d'un assentament dels primers cristians, el que segles despr\u00e9s es va convertir en el poble d'Ossos\" diu el rector. \"Aqu\u00ed, la neula s'afebleix. Alguna cosa deu quedar dels s\u00edmbols del cristianisme primigeni, romanents d'una fe m\u00e9s senzilla, m\u00e9s pura, que exerceix algun tipus de protecci\u00f3. Per\u00f2 ni aix\u00f2 podr\u00e0 aturar l'avan\u00e7 de la neula gaire temps\".</span></p><p style=\"text-align: justify;\"><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">T'agradaria dedicar-li alguna paraula d'\u00e0nim per\u00f2 la veritat que revela el seu cos evanescent \u00e9s irrefutable. El crepitar de les flames omple el teu silenci.</span></p>",
+                    "text": "<p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">El rector et dirigeix una mirada trista per\u00f2 de convicci\u00f3 f\u00e8rria.</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">\"Jo nom\u00e9s em cenyeixo als fets. Vaig confiar en la Creu i la Creu em va fallar. D\u00e9u \u00e9s feble en els s\u00edmbols moderns.&nbsp;</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">Ens hem obsessionat amb les formes i hem oblidat el que Ell \u00e9s de deb\u00f2\". Calla, com si les seves paraules li dolguessin. \"Per sort, vaig aconseguir arrossegar-me fins aqu\u00ed\".</span></p><p style=\"text-align: justify; \">\"Qu\u00e8 vol dir?\"</p><p style=\"text-align: justify; \"><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">\"Ens trobem en el que resta d'un assentament dels primers cristians, el que segles despr\u00e9s es va convertir en el poble d'Ossos\" diu el rector. \"Aqu\u00ed, la neula s'afebleix. Alguna cosa hi deu haver dels s\u00edmbols del cristianisme primigeni, romanents d'una fe m\u00e9s senzilla, m\u00e9s pura, que exerceix algun tipus de protecci\u00f3. Per\u00f2 ni aix\u00f2 podr\u00e0 aturar l'avan\u00e7 de la neula gaire temps\".</span></p><p style=\"text-align: justify;\"><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">T'agradaria dedicar-li alguna paraula d'\u00e0nim, per\u00f2 la veritat que revela el seu cos evanescent \u00e9s irrefutable. El crepitar de les flames omple el teu silenci.</span></p>",
                     "links": [
                         {
                             "text": "<p>Qu\u00e8 \u00e9s... aquesta neula?</p>",
@@ -2657,7 +2657,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\"><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">\"\u00c0nimes\" contesta el rector amb gravetat.</span></p><p style=\"text-align: justify;\"><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">Notes com un fred sobtat et recorre els nervis.</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background);\">\"No se li ha acudit preguntar-se per qu\u00e8 el poble es diu Ossos?\" prossegueix el sacerdot amb els ulls posats al foc. \"\u00c9s per la llacuna que hi ha a prop d'aqu\u00ed, seguint el cam\u00ed del nord. \u00c9s plena d'esquelets. No \u00e9s un cementiri; m\u00e9s aviat \u00e9s una fossa sense consagrar on pobles pagans anteriors al cristianisme llan\u00e7aven els cad\u00e0vers d'esclaus, criminals i tots aquells que no mereixien un enterrament digne. A les seves aig\u00fces hi ha centenars d'\u00e0nimes atrapades entre dos mons, corcades per la ira i el recel de no poder pert\u00e0nyer a cap\".&nbsp;</span></p><p style=\"text-align: justify; \">El sacerdot parla a batzegades, com si s'esforc\u00e9s per emp\u00e8nyer l'aire. El seu cos es dessagna en tirabuixons de baf cada cop m\u00e9s nombrosos.</p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">\"A la vora de la llacuna hi ha una fita de pedra amb vells s\u00edmbols que m'he esfor\u00e7at a traduir. Nom\u00e9s ho vaig aconseguir en part, per\u00f2 ara que... em fonc amb la neula, tamb\u00e9 soc part\u00edcip de tot el que ella \u00e9s\".</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">La seva veu \u00e9s poc m\u00e9s que un murmuri; l</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">a pell, paper l\u00edvid.</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">\"</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">H</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">i ha una manera de desfer-se d'aquestes \u00e0nimes turmentades. Per\u00f2 a mi... se m'acaba el temps\".</span></p>",
+                    "text": "<p style=\"text-align: justify;\"><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">\"\u00c0nimes\" contesta el rector amb gravetat.</span></p><p style=\"text-align: justify;\"><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">Notes com una fredor sobtada et recorre els nervis.</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background);\">\"No se li ha acudit preguntar-se per qu\u00e8 el poble es diu Ossos?\" prossegueix el sacerdot amb els ulls posats al foc. \"\u00c9s per la llacuna que hi ha a prop d'aqu\u00ed, seguint el cam\u00ed del nord. \u00c9s plena d'esquelets. No \u00e9s un cementiri; m\u00e9s aviat \u00e9s una fossa sense consagrar on pobles pagans anteriors al cristianisme llan\u00e7aven els cad\u00e0vers d'esclaus, criminals i tots aquells que no mereixien un enterrament digne. A les seves aig\u00fces hi ha centenars d'\u00e0nimes atrapades entre dos mons, corcades per la ira i el recel de no poder pert\u00e0nyer a cap\".&nbsp;</span></p><p style=\"text-align: justify; \">El sacerdot parla a batzegades, com si s'esforc\u00e9s per emp\u00e8nyer l'aire. El seu cos es dessagna en tirabuixons de baf cada cop m\u00e9s nombrosos.</p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">\"A la vora de la llacuna hi ha una fita de pedra amb vells s\u00edmbols que m'he esfor\u00e7at a traduir. Nom\u00e9s ho vaig aconseguir en part, per\u00f2 ara que... em fonc amb la neula, tamb\u00e9 soc part\u00edcip de tot el que ella \u00e9s\".</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">La seva veu \u00e9s poc m\u00e9s que un murmuri; l</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">a pell, l\u00edvid paper.</span></p><p style=\"text-align: justify; \"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">\"</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">H</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">i ha una manera de desfer-se d'aquestes \u00e0nimes turmentades. Per\u00f2 a mi... se m'acaba el temps\".</span></p>",
                     "links": [
                         {
                             "text": "Com ens podem desfer d'aquest mal?",
@@ -2678,7 +2678,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">No tens cap problema per trobar el rierol. Les seves aig\u00fces brillen, transparents, sota la lluna creixent. T'ajups a la vora molsosa i beus amb les mans. L'aigua \u00e9s fresca i t\u00e9 gust de terra neta.</span><br></p><p style=\"text-align: justify;\">Davant teu neda un grup de peixets. Es dispersen quan fiques les mans a l'aigua per\u00f2 tornen a aplegar-se tan bon punt les treus. Aix\u00f2 et fa recordar un serm\u00f3 que va fer una vegada el rector de la teva esgl\u00e9sia:\n\n<i>Benaurats els peixos, perqu\u00e8 en ells s'encarna Jesucrist Salvador.</i></p><p style=\"text-align: justify;\">T'incorpores amb forces i \u00e0nims renovats.</p>",
+                    "text": "<p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">No tens cap problema per trobar el rierol. Les seves aig\u00fces brillen, transparents, sota la lluna creixent. T'ajups a la vora molsosa i beus amb les mans. L'aigua \u00e9s fresca, amb un lleuger gust de terra.</span><br></p><p style=\"text-align: justify;\">Davant teu neda un grup de peixets. Es dispersen quan fiques les mans a l'aigua per\u00f2 tornen a aplegar-se tan bon punt les treus. Aix\u00f2 et fa recordar un serm\u00f3 que va fer una vegada el rector de la teva parròquia:\n\n<i>Benaurats els peixos, perqu\u00e8 en ells s'encarna Jesucrist Salvador.</i></p><p style=\"text-align: justify;\">T'incorpores amb forces renovades.</p>",
                     "links": [
                         {
                             "text": "<p>T'acostes al foc</p>",
@@ -2781,7 +2781,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">\"Juntament amb aquestes \u00e0nimes tamb\u00e9 s'hi va enterrar alg\u00fa...\" mussita el rector, \"alg\u00fa sacrificat per mantenir-les atrapades entre aquest m\u00f3n i el M\u00e9s Enll\u00e0. Una mena de guardi\u00e0... per\u00f2 aquest no pot res sense el seu cor, de la mateixa manera que el cor no pot res sense el guardi\u00e0\".</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">En algun lloc de l'erm sona un gemec apagat.</span><br></p><p style=\"text-align: justify;\">\"El cor del guardi\u00e0?\" mastegues.</p><p style=\"text-align: justify;\">\"<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Una pedra impregnada amb sang que brolla directament del seu cor; polida com una gota d'aigua, brillant com les brases.\"</span></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">El rector calla un instant. El seu rostre es contorsiona en una ganyota de dolor.</span></p><p style=\"text-align: justify;\">\"<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Els morts... recorren el nostre m\u00f3n, sembren desgr\u00e0cia al seu pas. Nom\u00e9s pot voler dir que alg\u00fa ha robat el cor... L'ha de t</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">robar!\"</span></p>",
+                    "text": "<p style=\"text-align: justify;\">\"Juntament amb aquestes \u00e0nimes tamb\u00e9 s'hi va enterrar alg\u00fa...\" mussita el rector, \"alg\u00fa que va ser sacrificat per mantenir-les atrapades entre aquest m\u00f3n i el M\u00e9s Enll\u00e0. Una mena de guardi\u00e0... per\u00f2 aquest no pot res sense el seu cor, de la mateixa manera que el cor no pot res sense el guardi\u00e0\".</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">En algun lloc de l'erm sona un gemec apagat.</span><br></p><p style=\"text-align: justify;\">\"El cor del guardi\u00e0?\" dius.</p><p style=\"text-align: justify;\">\"<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Una pedra impregnada amb la sang que brollà directament del seu cor; polida com una gota d'aigua, fulgurant com carbó ardent.\"</span></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">El rector calla un instant. El seu rostre es contorsiona en una ganyota de dolor.</span></p><p style=\"text-align: justify;\">\"<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Els morts... recorren el nostre m\u00f3n, sembren desgr\u00e0cia al seu pas. Això nom\u00e9s pot significar que alg\u00fa ha robat el cor... L'ha de t</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">robar!\"</span></p>",
                     "links": []
                 },
                 {
@@ -2792,7 +2792,7 @@
                             "compare_with_value": "1"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify;\">Recordes la gemma que vas trobar sota el terra de l'alcova del carnisser.<br></p>",
+                    "text": "<p style=\"text-align: justify;\">De sobte recordes la gemma que has trobat sota el terra de la cambra del carnisser.<br></p>",
                     "links": []
                 },
                 {
@@ -2860,7 +2860,7 @@
                         }
                     ],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">T'acostes a la fita. Ja a primera vista t'adones que fa molt de temps que \u00e9s clavada all\u00e0.</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Taques de molsa i l\u00edquens entapissen la pedra vetusta i</span>, tot i que la seva secci\u00f3 s'endevina quadrada a prop de la base, el vent i la pluja n'han desgastat la part superior fins a despullar-la de qualsevol simetria. Inspecciones la fita buscant algun tipus d'inscripci\u00f3, tot i que dubtes que puguis veure res sota l'espessor que la recobreix. </p><p style=\"text-align: justify;\">Aleshores t'adones que alg\u00fa ha raspat una cara sencera de la pedra per descobrir els s\u00edmbols que els l\u00edquens amagaven. Hi acostes la llanterna per intentar llegir-los per\u00f2 no estan escrits ni tan sols en un alfabet que et sigui familiar. T'hi esforces, en va, per treure'n algun sentit, fins que reapareix la neula per emborronar-los i el seu gemec atro\u00e7 et torna a colpejar.</p><p style=\"text-align: justify;\">Pres d'un p\u00e0nic sobtat arrenques a c\u00f3rrer, per\u00f2 no arribes gaire lluny. Cadascuna de les mil veus de la neula \u00e9s una punyalada enfonsada al teu cervell. <span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">T'esfondres al fang, portant-te les mans al cap, com si aix\u00ed poguessis mantenir-lo d'una sola pe\u00e7a; intentes cridar per\u00f2 de la boca nom\u00e9s et surten filagarses vaporoses. Com fum sense foc, el teu cos es volatilitza i la teva ment es fa miques amb ell.</span></p>",
+                    "text": "<p style=\"text-align: justify; \">T'acostes a la fita. Ja a primera vista t'adones que fa molt de temps que està clavada all\u00e0.</p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Taques de molsa i l\u00edquens entapissen la pedra vetusta i</span>, tot i que la seva secci\u00f3 s'endevina quadrada a prop de la base, el vent i la pluja n'han desgastat la part superior fins a despullar-la de qualsevol simetria. Inspecciones la fita buscant algun tipus d'inscripci\u00f3, tot i que dubtes que puguis veure res sota l'espessor que la recobreix. </p><p style=\"text-align: justify;\">Aleshores t'adones que alg\u00fa ha raspat una cara sencera de la pedra per descobrir els s\u00edmbols que els l\u00edquens amagaven. Hi acostes la llanterna per intentar llegir-los per\u00f2 ni tan sols estan escrits en un alfabet que et sigui familiar. T'esforces, en va, per treure'n algun sentit, fins que reapareix la neula per emborronar-los i el seu gemec atro\u00e7 et torna a colpejar.</p><p style=\"text-align: justify;\">Presa d'un p\u00e0nic sobtat arrenques a c\u00f3rrer, per\u00f2 no arribes gaire lluny. Cadascuna de les mil veus de la neula \u00e9s una punyalada enfonsada al teu cervell. <span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">T'esfondres al fang, portant-te les mans al cap, com si aix\u00ed poguessis mantenir-lo d'una sola pe\u00e7a; intentes cridar per\u00f2 de la boca nom\u00e9s et surten filagarses vaporoses. Com fum sense foc, el teu cos es volatilitza i la teva ment es fa miques amb ell.</span></p>",
                     "links": [
                         {
                             "text": "<p>Interposes el crucifix</p>",
@@ -2903,7 +2903,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Arribes a una llacuna quieta i fosca; les seves aig\u00fces semblen estendre's sense fi en les negres profunditats de la nit. Sobre els c\u00f2dols de la vora<span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">&nbsp;s'amunteguen conglomerats d'algues negres que no sabries dir si s\u00f3n vives o mortes.&nbsp;</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">L</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">a pudor de descomposici\u00f3 \u00e9s gaireb\u00e9 insuportable. N</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">i els arbustos ressecs de l'erm gosen cr\u00e9ixer aqu\u00ed.</span></p><p style=\"text-align: justify; \">Acostes el fanal a l'aigua, per\u00f2 aquesta rebutja la teva llum com un mirall de basalt. L'\u00fanic que aconsegueixes veure s\u00f3n els parracs de la neula que repten per la superf\u00edcie negra, estenent els seus dits retor\u00e7ats cap a tu.</p>",
+                    "text": "<p style=\"text-align: justify; \">Arribes a una llacuna quieta i fosca; les seves aig\u00fces semblen estendre's sense fi en les negres profunditats de la nit. Sobre els c\u00f2dols de la riba<span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">&nbsp;s'amunteguen conglomerats d'algues negres que no sabries dir si s\u00f3n vives o mortes.&nbsp;</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">L</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">a pudor de descomposici\u00f3 \u00e9s gaireb\u00e9 insuportable. N</span><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">i els arbustos ressecs de l'erm gosen cr\u00e9ixer aqu\u00ed.</span></p><p style=\"text-align: justify; \">Acostes el fanal a l'aigua, per\u00f2 aquesta rebutja la teva llum com un mirall de basalt. L'\u00fanic que aconsegueixes veure s\u00f3n parracs de neula que repten per la superf\u00edcie negra, estenent els seus dits retor\u00e7ats cap a tu.</p>",
                     "links": [
                         {
                             "text": "<p>Llances la gemma a l'aigua</p>",
@@ -2917,7 +2917,7 @@
                             ]
                         },
                         {
-                            "text": "<p>Continues caminant per la vora</p>",
+                            "text": "<p>Continues caminant per la riba</p>",
                             "destination_scene_id": 20272,
                             "consequences": [],
                             "conditions": []
@@ -2935,10 +2935,10 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">El cor del guardi\u00e0 resplendeix a la teva m\u00e0 com un far enmig d'un oce\u00e0 de tenebres. El llances amb totes les teves forces al centre de la llacuna; la gemma talla la negror com un cometa fins que finalment s'enfonsa amb un xipolleig en algun lloc de la foscor.</p><p style=\"text-align: justify; \">Esperes en silenci. Et sembla veure com si durant un instant les aig\u00fces resplendissin amb un lleu to vermell\u00f3s, per\u00f2 aix\u00f2 \u00e9s tot. La neula continua espessint-se, acostant-te els seus tentacles. No tan lluny aquesta vegada torna a ressonar el seu lament odi\u00f3s.</p>",
+                    "text": "<p style=\"text-align: justify; \">El cor del guardi\u00e0 resplendeix a la teva m\u00e0 com un far enmig d'un oce\u00e0 de tenebres. El llances amb totes les teves forces al centre de la llacuna; la gemma talla la negror com un cometa fins que finalment s'enfonsa amb un xipolleig en algun lloc de la foscor.</p><p style=\"text-align: justify; \">Esperes en silenci. Et sembla veure com si durant un instant les aig\u00fces resplendissin amb un lleu to vermell\u00f3s, per\u00f2 aix\u00f2 \u00e9s tot. La neula continua espessint-se, acostant els seus tentacles a tu. No tan lluny aquesta vegada, torna a ressonar el seu lament odi\u00f3s.</p>",
                     "links": [
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 20265,
                             "consequences": [],
                             "conditions": []
@@ -2956,7 +2956,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Camines a una certa dist\u00e0ncia de la vora per evitar els munts repulsius de descomposici\u00f3. Les algues cruixen, seques, sota les teves soles. Sembla que el nivell de l'aigua \u00e9s m\u00e9s baix del que solia ser.</p><p style=\"text-align: justify; \">La neula s'ha elevat com un miasma i sura al teu voltant enganxant els seus circells a la teva roba. Encara no \u00e9s gaire espessa <span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">per\u00f2 el seu gemec omin\u00f3s ja ressona en la foscor. Et tapes una orella amb una m\u00e0; amb l'altra, per\u00f2, has de sostenir la llanterna.</span></p><p style=\"text-align: justify; \">Aleshores t'adones d'una construcci\u00f3 de color clar que s'al\u00e7a entre les tenebres que inunden la llacuna, a un tret de pedra de la vora. Si la volguessis investigar hauries d'entrar a l'aigua.</p>",
+                    "text": "<p style=\"text-align: justify; \">Camines a una certa dist\u00e0ncia de la riba per no trepitjar els repulsius muntells de descomposici\u00f3. Les algues cruixen, seques, sota les teves soles. Sembla que el nivell de l'aigua \u00e9s m\u00e9s baix del que solia ser.</p><p style=\"text-align: justify; \">La neula s'ha elevat com un miasma i sura al teu voltant enganxant els seus circells a la teva roba. Encara no \u00e9s gaire espessa <span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">per\u00f2 el seu gemec omin\u00f3s ja ressona en la foscor. Et tapes una orella amb una m\u00e0; amb l'altra, per\u00f2, has de sostenir la llanterna.</span></p><p style=\"text-align: justify; \">Aleshores t'adones d'una construcci\u00f3 de color clar que s'al\u00e7a entre les tenebres que inunden la llacuna, a un tir de pedra de la riba. Si la volguessis investigar, hauries d'entrar a l'aigua.</p>",
                     "links": [
                         {
                             "text": "<p>Investigues la construcci\u00f3</p>",
@@ -2988,7 +2988,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\">T'endinses en les aig\u00fces t\u00e8rboles i pudents, enfonsant-te fins als turmells en el matal\u00e0s immund d'algues i fang que entapissa el fons.&nbsp;<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Per sort, la llacuna no \u00e9s gaire profunda i</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">&nbsp;quan arribes al teu objectiu amb prou feines et cobreix fins a la cintura.</span></p><p style=\"text-align: justify; \">Passeges la llum per damunt de la construcci\u00f3 per revelar que es tracta d'un t\u00famul allargat, constru\u00eft amb pedres clares que \u00f2bviament no pertanyen a la llacuna. Marques d'aigua i flocs d'algues penjant pertot arreu evidencien que estava submergit.</p><p style=\"text-align: justify; \">Alg\u00fa ha apartat una de les tres lloses que el tapaven. A l'interior, mig cobert pel llot, hi descansa un esquelet amb una m\u00e0 damunt del pit.</p>",
+                    "text": "<p style=\"text-align: justify;\">T'endinses en les aig\u00fces t\u00e8rboles i pudents, enfonsant-te fins als turmells en el coixí immund d'algues i fang que entapissa el fons.&nbsp;<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">Per sort, la llacuna no \u00e9s gaire profunda i</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">&nbsp;quan arribes al teu objectiu amb prou feines et cobreix fins a la cintura.</span></p><p style=\"text-align: justify; \">Passeges la llum per damunt de la construcci\u00f3 per revelar que es tracta d'un t\u00famul allargat, constru\u00eft amb pedres clares que \u00f2bviament no pertanyen a la llacuna. Marques d'aigua i els flocs d'algues que el recobreixen evidencien que estava submergit.</p><p style=\"text-align: justify; \">Alg\u00fa ha apartat una de les lloses que el segellaven. A l'interior, mig cobert pel llot, hi descansa un esquelet amb una m\u00e0 damunt del pit.</p>",
                     "links": [
                         {
                             "text": "<p>Diposites la gemma a la m\u00e0 de l'esquelet</p>",
@@ -3002,7 +3002,7 @@
                             ]
                         },
                         {
-                            "text": "<p>Tornes i continues caminant per la vora</p>",
+                            "text": "<p>Tornes i continues caminant per la riba</p>",
                             "destination_scene_id": 20274,
                             "consequences": [],
                             "conditions": [
@@ -3030,7 +3030,7 @@
                         }
                     ],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Continues recorrent la vora de la llacuna, tot i que no arribes gaire lluny.</p><p style=\"text-align: justify; \">Crits aguts, greus, lamentacions, rialles, xiscles, un pandem\u00f2nium de veus et retrunyen al crani com un sac de c\u00f2dols. No hi veus, no sents res, les veus t'omplen, et desborden; en va crides i sacseges el cap per foragitar-les. Caus de cara al fang; la teva m\u00e0, guiada per l'\u00faltim romanent de consci\u00e8ncia, busca una salvaci\u00f3.</p>",
+                    "text": "<p style=\"text-align: justify; \">Continues recorrent la riba de la llacuna, tot i que no arribes gaire lluny.</p><p style=\"text-align: justify; \">Crits aguts, greus, lamentacions, rialles, xiscles, un pandem\u00f2nium de veus retrunyen dins sel teu crani com un sac de rocs. No hi veus, no sents res, les veus t'omplen, et desborden; en va crides i sacseges el cap per foragitar-les. Caus al fang; la teva m\u00e0, guiada per un darrer romanent de consci\u00e8ncia, busca una salvaci\u00f3.</p>",
                     "links": [
                         {
                             "text": "<p>Interposes el crucifix</p>",
@@ -3073,7 +3073,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Treus del sarr\u00f3 el cor del guardi\u00e0; sents la gemma c\u00e0lida a la m\u00e0 i les seves vetes semblen fluir com rius carmesins sota la seva superf\u00edcie polida.</p><p style=\"text-align: justify; \">La diposites, tremolant, a la m\u00e0 de l'esquelet, sota el llot. Just quan la deixes anar sents un cruixit d'ossos. L'esquelet <i>s'ha mogut?</i></p><p style=\"text-align: justify; \">Per\u00f2 no tens temps per a cab\u00f2ries. De sobte una deflagraci\u00f3 escarlata encegadora esclata al t\u00famul i s'expandeix per la llacuna, il\u00b7luminant la nit de sang. Despr\u00e9s, el vent. Una for\u00e7a de succi\u00f3 brutal retorna la neula als llimbs on pertany; els parracs et passen pel costat a una velocitat vertiginosa, els seus crits ara no s\u00f3n lamentacions, sin\u00f3 xiscles de r\u00e0bia que amenacen de fer-te esclatar el cap.</p>",
+                    "text": "<p style=\"text-align: justify; \">Extreus del sarr\u00f3 el cor del guardi\u00e0; sents la gemma c\u00e0lida a la m\u00e0, i les seves vetes semblen fluir com rius carmesins sota la superf\u00edcie polida.</p><p style=\"text-align: justify; \">La diposites, tremolant, a la m\u00e0 de l'esquelet. Just quan la deixes anar sents un cruixit d'ossos. L'esquelet <i>s'ha mogut?</i></p><p style=\"text-align: justify; \">Per\u00f2 no tens temps per a cavil·lacions. De sobte, una deflagraci\u00f3 escarlata esclata al t\u00famul i s'expandeix per la llacuna, il\u00b7luminant la nit de sang. Despr\u00e9s, el vent. Una for\u00e7a de succi\u00f3 brutal que retorna la neula als llimbs on pertany; parracs i filaments vaporosos passen pel teu costat a una velocitat vertiginosa, els seus crits ara no s\u00f3n lamentacions, sin\u00f3 xiscles de r\u00e0bia que amenacen de fer-te esclatar el cap.</p>",
                     "links": [
                         {
                             "text": "<p>Et tapes les orelles</p>",
@@ -3094,10 +3094,10 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify;\"><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">Arrenques a c\u00f3rrer sense cap direcci\u00f3 concreta, amb l'\u00fanic prop\u00f2sit de deixar enrere aquest infame fangar. La llanterna et tremola al davant com la llum d'un navili en un mar de neula; nom\u00e9s els impactes de les teves soles demostren que no est\u00e0s caient per un buit infinit.&nbsp;</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">Per\u00f2 la boira no s'acaba mai; \u00e9s com si s'estengu\u00e9s a la mida de les teves passes.</span><br></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">No hi ha manera d'escapar-ne, ni dels seus crits.</span></p>",
+                    "text": "<p style=\"text-align: justify;\"><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">Arrenques a c\u00f3rrer sense direcci\u00f3, amb l'\u00fanic prop\u00f2sit d'allunyar-te d'aquest infame fangar. La llanterna tremola a la teva mà com el fanal de proa d'un navili en un mar de boira; nom\u00e9s els impactes de les teves soles demostren que ets sobre terra ferma, i no caient per un buit infinit.&nbsp;</span><span style=\"color: var(--text-color); font-size: 1rem; background-color: var(--widget-background);\">Per\u00f2 la neula, com si s'estengu\u00e9s a la mida de les teves passes, no s'acaba mai.</span><br></p><p style=\"text-align: justify;\"><span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">No hi ha manera d'escapar-ne, ni dels seus crits.</span></p>",
                     "links": [
                         {
-                            "text": "La neula s'abat sobre tu",
+                            "text": "La neula cau sobre teu",
                             "destination_scene_id": 19692,
                             "consequences": [],
                             "conditions": [
@@ -3108,7 +3108,7 @@
                             ]
                         },
                         {
-                            "text": "<p>La neula s'abat sobre tu</p>",
+                            "text": "<p>La neula cau sobre teu</p>",
                             "destination_scene_id": 20265,
                             "consequences": [],
                             "conditions": [
@@ -3131,7 +3131,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Per sort, tot s'acaba r\u00e0pidament.</p><p style=\"text-align: justify; \">La nit torna a brillar freda i neta. A l'aire fresc no hi queda rastre de la pudor putrefacta que emanava de la llacuna. Tornes a col\u00b7locar les lloses damunt el t\u00famul i recuperes la llanterna de l'aigua. La vas deixar anar quan la teva m\u00e0 va preferir aferrar-se al crucifix.</p>",
+                    "text": "<p style=\"text-align: justify; \">Per sort, tot s'acaba r\u00e0pid.</p><p style=\"text-align: justify; \">La nit torna a brillar freda i neta. A l'aire fresc no hi queda rastre de la putrefacció que emanava de la llacuna. Tornes a col\u00b7locar la llosa damunt el t\u00famul i recuperes la llanterna de l'aigua. L'has deixat anar quan la teva m\u00e0 ha preferit aferrar-se al crucifix.</p>",
                     "links": []
                 },
                 {
@@ -3142,7 +3142,7 @@
                             "compare_with_value": "1"
                         }
                     ],
-                    "text": "<p style=\"text-align: justify;\">Et plantejes si hauries de tornar a Ossos tot i que els vilatans van decidir enviar-te a una mort segura. Saps que van obrar empesos per la por i l'afany de protegir la seva vida i la de les seves fam\u00edlies, per\u00f2 tot i aix\u00ed l'\u00faltim que desitges \u00e9s<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;tornar-te a trobar amb ells.</span></p><p style=\"text-align: justify;\">Has retornat el cor al seu lloc. Si el tornen a robar, les conseq\u00fc\u00e8ncies seran un c\u00e0stig just per a la seva avar\u00edcia. A tu et queda un llarg cam\u00ed per davant i t'emportes la certesa d'haver obrat b\u00e9.</p><p style=\"text-align: justify;\">Aix\u00ed que, sense perdre ni un instant m\u00e9s, escorres com pots la roba xopa i et poses en marxa deixant-te guiar per la lluna.</p><p style=\"text-align: justify;\">Potser ara trobar\u00e0s el cam\u00ed correcte.</p><p><i>BEN FET!</i></p>",
+                    "text": "<p style=\"text-align: justify;\">Et plantejes si hauries de tornar a Ossos tot i que els vilatans han decidit enviar-te a una mort segura. Saps que han obrat empesos per la por i l'afany de protegir la seva vida i la de les seves fam\u00edlies, per\u00f2 tot i aix\u00ed l'\u00faltim que desitges \u00e9s<span style=\"background-color: var(--widget-background); color: var(--text-color); font-size: 1rem;\">&nbsp;tornar-te a trobar amb ells.</span></p><p style=\"text-align: justify;\">Has retornat el cor al seu lloc. Si el tornen a robar, les conseq\u00fc\u00e8ncies seran un c\u00e0stig just per a la seva niciesa. A tu et queda un llarg cam\u00ed per davant i t'emportes la certesa d'haver obrat b\u00e9.</p><p style=\"text-align: justify;\">Aix\u00ed que, sense perdre ni un instant m\u00e9s, escorres com pots la roba xopa i et poses en marxa deixant-te guiar per la lluna.</p><p style=\"text-align: justify;\">Potser ara trobar\u00e0s el cam\u00ed correcte.</p><p><i>BEN FET!</i></p>",
                     "links": []
                 },
                 {
