@@ -249,7 +249,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">Et trobes al carrer major d'Ossos. L'edifici m\u00e9s notori \u00e9s una esgl\u00e9sia amb un petit cementiri al costat i un campanar ru\u00efn\u00f3s que apunta cap a la lluna com un dit crispat. A l'altra banda del carrer es pot llegir la paraula <i>posada</i> escrita directament sobre la pedra al damunt una porta esbotzada, flanquejada per finestres fosques, on pengen teranyines com cortines fantasmals.</p><p style=\"text-align: justify;\">El carrer s'allarga fins a perdre's en la foscor. A les cases no s'hi veu cap mena de llum.</p>",
+                    "text": "<p style=\"text-align: justify; \">Et trobes al carrer major d'Ossos. L'edifici m\u00e9s notori \u00e9s una esgl\u00e9sia amb un petit cementiri al costat i un campanar ru\u00efn\u00f3s que apunta cap a la lluna com un dit crispat. A l'altra banda del carrer, escrita directament sobre la pedra, es pot llegir la paraula <i>posada</i> damunt una porta esbotzada, flanquejada per finestres fosques on pengen teranyines com cortines fantasmals.</p><p style=\"text-align: justify;\">El carrer s'allarga fins a perdre's en la foscor. A les cases no s'hi veu cap mena de llum.</p>",
                     "links": [
                         {
                             "text": "<p>Entres a l'esgl\u00e9sia</p>",
