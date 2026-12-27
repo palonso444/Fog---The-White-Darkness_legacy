@@ -249,7 +249,7 @@
                 {
                     "consequences": [],
                     "conditions": [],
-                    "text": "<p style=\"text-align: justify; \">You find yourself on the main street of Bones. The most prominent building is a church with a small cemetery beside it and a crumbling bell tower that points towards the moon like a clenched finger. On the opposite side of the street, the word <i>inn</i> is written directly on the stone above a broken-down door, flanked by dark windows where cobwebs cling like ghostly curtains.</p><p style=\"text-align: justify;\">The street stretches on until it disappears into the darkness. No light can be seen in any of the houses.</p>",
+                    "text": "<p style=\"text-align: justify; \">You find yourself on the main street of Bones. The most prominent building is a church with a small cemetery beside it and a crumbling bell tower that points towards the moon like a gnarled finger. On the opposite side of the street, the word <i>inn</i> is written directly on the stone above a broken-down door, flanked by dark windows where cobwebs cling like ghostly curtains.</p><p style=\"text-align: justify;\">The street stretches on until it disappears into the darkness. No light can be seen in any of the houses.</p>",
                     "links": [
                         {
                             "text": "<p>Enter the church</p>",
